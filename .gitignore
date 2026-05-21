@@ -1,0 +1,14 @@
+# --- Credenciales y Configuración Sensible ---
+.env
+
+# --- Entorno Virtual ---
+venv/
+.venv/
+env/
+
+# --- Archivos temporales y caché de Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
